@@ -38,23 +38,11 @@ Required packages:
 
 This project requires financial data API access. Follow these steps:
 
-#### Option 1: Financial Modeling Prep (Recommended)
+#### Financial Modeling Prep (Recommended)
 1. **Go to**: [https://financialmodelingprep.com/developer/docs](https://financialmodelingprep.com/developer/docs)
 2. **Sign up** for a free account
 3. **Get your API key** from the dashboard
 4. **Free tier includes**: 250 requests/day (sufficient for testing)
-
-#### Option 2: Alpha Vantage
-1. **Go to**: [https://www.alphavantage.co/support/#api-key](https://www.alphavantage.co/support/#api-key)
-2. **Sign up** for a free account
-3. **Get your API key** immediately
-4. **Free tier includes**: 5 API requests/minute, 500 requests/day
-
-#### Option 3: Twelve Data
-1. **Go to**: [https://twelvedata.com/pricing](https://twelvedata.com/pricing)
-2. **Sign up** for free account
-3. **Get API key** from dashboard
-4. **Free tier includes**: 800 requests/day
 
 ### 4. Add Your API Key
 
@@ -170,19 +158,11 @@ For production systems:
 
 ## 🛡️ Security Best Practices
 
-1. **Environment Variables**: Store API keys in environment variables
-   ```bash
-   export BTC_API_KEY="your_key_here"
-   ```
-
-2. **Configuration Files**: Use separate config files (not committed to git)
+1. **Configuration Files**: Use separate config files (not committed to git)
    ```python
    # config_local.py (in .gitignore)
    API_KEY = "your_actual_key"
    ```
-
-3. **Docker Secrets**: For containerized deployments
-4. **Cloud Key Management**: Use AWS Secrets Manager, Azure Key Vault, etc.
 
 ## 📋 Project Structure
 
